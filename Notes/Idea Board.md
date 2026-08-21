@@ -1,0 +1,4 @@
+- Content Hub for companies - foundation + custom? 
+- Football AI: We are transforming coaching --> scheming, leading, teaching, developing young men
+- Build a team of personal software engineers to build website and apps (AI)
+- Look into nuclear - where energy is heading and can really help easy tensions around the world
